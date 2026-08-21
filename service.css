@@ -1,0 +1,93 @@
+.container{
+      background-color: rgb(5, 5, 49);
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+}
+.logo{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.navlink a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px ;
+    font-size: 30px;
+    padding: 10px;
+}
+.butt button{
+    background-color: rgb(37, 112, 32);
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+}
+button:hover{
+    background-color: rgb(117, 174, 117);
+}
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.service{
+    text-align: center;
+    padding: 10px;
+
+}
+.service p{
+    font-size: 20px;
+}
+.service-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+
+
+}
+.service-card{
+     width:280px;
+    padding:25px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+
+}
+.service-card img{
+    width:60px;
+}
+.service-card h3{
+    margin-top:10px;
+}
+
+.service-card p{
+    color:#555;
+}
+.service-card:hover{
+    transform: translateY(-10px);
+}
+.service-cta{
+    margin-top:50px;
+    background:rgb(9, 9, 37);
+    color:white;
+    padding:40px;
+    text-align: center;
+}
+.btn {
+     background-color: rgb(37, 112, 32);
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+}
+.service-cta a{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}

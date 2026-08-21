@@ -1,0 +1,112 @@
+.container{
+      background-color: rgb(5, 5, 49);
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+}
+.logo{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.navlink a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px ;
+    font-size: 30px;
+    padding: 10px;
+}
+.butt button{
+    background-color: rgb(37, 112, 32);
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+}
+button:hover{
+    background-color: rgb(117, 174, 117);
+}
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.banner{
+    text-align: center;
+    padding: 10px;
+
+}
+.box{
+    justify-content: center;
+    display: flex;
+    margin-top: 10px;
+
+
+}
+.boxx {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow:0 10px 25px rgba(180, 179, 179, 0.403);
+    width: 520px;
+    padding: 30px;
+
+}
+.boxx h2{
+    text-align: center;
+    color: rgb(5, 5, 49);
+}
+.boxx input,
+.boxx textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: 1px solid rgb(199, 198, 198);
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+    outline: none;
+    box-sizing: border-box;
+}
+.boxx input:focus,
+.boxx textarea:focus{
+    border-color: rgb(5, 5, 49) ;
+    box-shadow: 0 0 5px  rgba(174, 174, 174, 0.542);
+}
+.boxx textarea{
+    resize: none;
+}
+.boxx button{
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background-color:  rgb(5, 5, 49);
+    border-radius: 8px;
+    font-size: 15px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 25px;
+    
+}
+.card img{
+    width: 60px;
+}
+.card{
+    gap: 25px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(194, 193, 193, 0.666);
+    border-radius: 10px;
+    width: 220px;
+
+    text-align: center;
+
+}
+.boxx button:hover{
+    background-color: black;
+}

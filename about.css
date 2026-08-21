@@ -1,0 +1,100 @@
+.container{
+      background-color: rgb(5, 5, 49);
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+}
+.logo{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.navlink a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px ;
+    font-size: 30px;
+    padding: 10px;
+}
+.butt button{
+    background-color: rgb(37, 112, 32);
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+}
+button:hover{
+    background-color: rgb(117, 174, 117);
+}
+body{
+    margin: 0%;
+    padding: 0%;
+}
+.aabout{
+    display:flex
+}
+.front img{
+    width: 400px;
+    height: 250px;
+    margin-left: 200px;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+.about {
+   margin-top: 50px;
+   margin-left: 50px;
+   padding: 10px;
+}
+.about p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.we{
+    text-align: center;
+    padding: 10PX;
+    margin-top: 50PX;
+
+}
+.we h4{
+    font-size: 30px;
+    
+}
+.we p{
+    font-size: 20px;
+}
+.who{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+.who img{
+    width: 60px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    width:250px;
+    text-align:center;
+}
+.team{
+     margin-top:60px;
+    text-align:center;
+}
+.team-members{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.member img{
+    border-radius: 100%;
+    width:120px;
+    height:120px;
+}
+.member{
+    text-align: center;
+
+}
